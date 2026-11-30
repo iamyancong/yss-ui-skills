@@ -1,7 +1,7 @@
 {
-  "version": "1.14.1",
-  "gitCommit": "a9573717e8724a5068922a35aa5f75ec05d043b6",
-  "generatedAt": "2026-11-30T06:29:12.475Z",
+  "version": "1.14.2",
+  "gitCommit": "767f571efcd35a8fdbde9099c18765a49e9b38d4",
+  "generatedAt": "2026-11-30T07:14:20.560Z",
   "skillsCount": 29,
   "skills": [
     "api-integration",
@@ -39,7 +39,7 @@
     "skills/component-selection-imports/SKILL.md": "d53b74bed1bacf8a64506cb347cbc417216a3771b0747800e1ec76dac9ca7068",
     "skills/create-yss-app/SKILL.md": "da688fb272c77ec938a468df816b8a322c8f07fb2a8fafae07fe9464383d60ba",
     "skills/create-yss-app/references/params.md": "dc35219f1eb9385d569caed639e0985d1c046be349ca5dca5af5f7bac76ef8e1",
-    "skills/create-yss-app/references/troubleshooting.md": "bf945618473deb0b2fa62378465c39337138fdf79440f08bb982ecb0f20e7d58",
+    "skills/create-yss-app/references/troubleshooting.md": "20232c112eb46fafac3999301ba3774db09a9d8339a37c28a1e4dc821d1532fc",
     "skills/file-export-download/SKILL.md": "0fa82694a2292a79827ebb4eb58f14694e5a08702fd8d5dc250ae0c23105ebb4",
     "skills/file-export-download/agents/openai.yaml": "6063e558fbbd91055d48e55851eff7927d76b466b592ecf1b12affa7671f7cd3",
     "skills/formily-foundation/SKILL.md": "6456bcce4efdc12033ddeb79d197090c64e0b6716d7669f2dc738d7f78c42157",
