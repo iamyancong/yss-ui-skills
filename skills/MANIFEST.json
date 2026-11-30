@@ -1,7 +1,7 @@
 {
-  "version": "1.14.2",
-  "gitCommit": "767f571efcd35a8fdbde9099c18765a49e9b38d4",
-  "generatedAt": "2026-11-30T07:14:20.560Z",
+  "version": "1.14.3",
+  "gitCommit": "14dde48e1577848e1cae5f5628d315a9b45cdb72",
+  "generatedAt": "2026-11-30T09:49:03.242Z",
   "skillsCount": 29,
   "skills": [
     "api-integration",
